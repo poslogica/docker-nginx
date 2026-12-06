@@ -12,8 +12,8 @@ declare branches=(
 # Current nginx versions
 # Remember to update pkgosschecksum when changing this.
 declare -A nginx=(
-    [mainline]='1.31.8'
-    [stable]='1.30.6'
+    [mainline]='1.31.10'
+    [stable]='1.30.8'
 )
 
 # Current njs versions
@@ -37,8 +37,8 @@ declare -A otel=(
 
 # Current acme versions
 declare -A acme=(
-    [mainline]='0.4.1'
-    [stable]='0.4.1'
+    [mainline]='0.4.2'
+    [stable]='0.4.2'
 )
 
 # Current nginx package patchlevel version
@@ -81,8 +81,8 @@ declare -A rev=(
 # revision/tag in the previous block
 # Used in builds for architectures not packaged by nginx.org
 declare -A pkgosschecksum=(
-    [mainline]='e5f00e946092f1e50144db1d26e52d43efb2bc2cbb93b3b5b468aaf78516afab169af9f21d115276c60de8bfc6da1615acc0d092cc99f7b0ed1abb182af56d0d'
-    [stable]='c16280934a44f7358992d39bb1d876a58e978c58371b96fd212de3f58c7ba40c31a683c54ee46c85d0844ca18fd7addeafbb29a8e06a9d1e164a8628a4739eee'
+    [mainline]='7cb563d74d8b6574dff31fc1f09f8512ed6b7a4fbdafd209d01188d8cd1b3b7eb98ac1876ce49882efeb8385be14600fa24a95ef97c8f26200ee40f92c27bb2d'
+    [stable]='029fd2bc1c27492fe6b095f346358692dca4fafd49c82269958ef8383a985d6b0383e5acd8af5603900d037e6f7fe569de15581873e50cc711b1f600259dfd9d'
 )
 
 get_packages() {
